@@ -1,0 +1,37 @@
+
+# Secrets and Environment Variables
+.env
+.env.*
+.env.production
+.env.local
+
+!.env.example
+
+# Security Keys and Certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+id_rsa*
+*.ovpn
+# Docker Mounted Data Directories
+data/
+*/data/
+*/db/
+*/database/
+*/mysql/
+*/postgres/
+*/mariadb/
+# Logs
+*.log
+logs/
+*/logs/
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
